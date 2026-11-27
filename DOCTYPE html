@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Kittuuu ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg,#ffe0eb,#fff0f5,#ffd1e1);
+  color: #a83262;
+  text-align: center;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden { display: none; }
+
+h1 { font-size: 30px; }
+p {
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.heart { font-size: 55px; }
+
+button {
+  background: #e75480;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 24px;
+  font-size: 17px;
+  margin: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px #eaa0bb;
+}
+
+button:active { transform: scale(.95); }
+</style>
+</head>
+
+<body>
+
+<div class="page" id="p1">
+  <div class="heart">🎀</div>
+  <h1>Oyyyyy mereeeee Kittuuuuu!</h1>
+  <p>
+    Aap yahan aa gaye? 🥺❤️<br>
+    Achhaaa, pehle ek pyaari si smile dijiye.
+    Aapki Sugguu ne kuch banaya hai!
+  </p>
+  <button onclick="next(2)">Open karo naaaa 🤭</button>
+</div>
+
+<div class="page hidden" id="p2">
+  <div class="heart">🥹</div>
+  <h1>Awwww mera bachchaaaa!</h1>
+  <p>
+    Idhar aao naaaaa mere paas.
+    Kya kar rahe ho itne pyaare pyaare?
+    Mann kar raha hai bas aapko dekhti rahun.
+    Mera cutuuuu sa Kittuuu! ❤️
+  </p>
+  <button onclick="next(3)">Aur bolo naaa 🥺</button>
+</div>
+
+<div class="page hidden" id="p3">
+  <div class="heart">🫂</div>
+  <h1>Hugggg timeeeee!</h1>
+  <p>
+    Aaooooo, apni Sugguu ko hug kar lo.
+    Ek tight walaaaaa hugggg!
+    Aur haan, abhi chhodna mat.
+    Mujhe aapke paas rehna haiii.
+  </p>
+  <button onclick="next(4)">Kissieee time 💋</button>
+</div>
+
+<div class="page hidden" id="p4">
+  <div class="heart">💋</div>
+  <h1>Muuuaaaahhhhh!</h1>
+  <p>
+    Ek kissieee idharrrrr,
+    ek kissieee udharrrrr,
+    aur ek forehead peeee!
+    Awww mera pyaara sa bachchaaa. 🤭
+  </p>
+  <button onclick="next(5)">Ek secret bataun? ❤️</button>
+</div>
+
+<div class="page hidden" id="p5">
+  <div class="heart">🥺❤️</div>
+  <h1>Ek baat suniyegaaaa...</h1>
+  <p>
+    Kabhi kabhi mujhe bas aapki voice sunni hoti hai.
+    Kuch bolna bhi nahi hota,
+    bas aap bolte raho aur main sunti rahun.
+    Aapki voice meri comfort hai, Kittuuu.
+  </p>
+  <button onclick="next(6)">Last wala surpriseee 🎀</button>
+</div>
+
+<div class="page hidden" id="p6">
+  <div class="heart">🧿❤️</div>
+  <h1>I LOVE YOUUUU!</h1>
+  <p>
+    Mera Kittuuu, aapko bohot saara pyaar!
+    Aapki Sugguu ko aapke saath bohot saari
+    memories banani hain.
+    Ab jaldi se milne aaiye naaaaa!
+    <br><br>
+    Aapki hi chhoti si Sugguu. 🥹🤍
+  </p>
+  <button onclick="alert('Muuuaaaahhhhh! Meri jaan! 💋❤️')">
+    One last kissieee 💋
+  </button>
+</div>
+
+<script>
+function next(number) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.add('hidden');
+  });
+  document.getElementById('p' + number).classList.remove('hidden');
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
