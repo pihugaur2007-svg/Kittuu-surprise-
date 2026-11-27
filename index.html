@@ -1,1 +1,112 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Kittuuu ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: linear-gradient(135deg,#ffe0eb,#fff5f7,#ffd1df);
+  font-family: Georgia, serif;
+  color: #713047;
+  text-align: center;
+}
+.card {
+  max-width: 550px;
+  margin: 25px auto;
+  padding: 28px 20px;
+  background: #ffffffed;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #d65b8530;
+}
+h1,h2 { color: #c32e60; }
+p { font-size: 17px; line-height: 1.9; }
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 22px;
+  margin: 10px;
+  background: #ce356b;
+  color: white;
+  font-size: 16px;
+}
+.hidden { display: none; }
+.heart { font-size: 55px; }
+.note {
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 15px;
+  margin: 12px 0;
+}
+.big { font-size: 23px; color: #c32e60; }
+</style>
+</head>
+
+<body>
+<div class="card">
+  <div class="heart">💗</div>
+  <h1>Heyyyy Kittuuu!</h1>
+  <p>Oyeeee, aap! Your Sugguu has made something for you. 😂❤️</p>
+  <p>And haan, end tak dekhna. No skipping!</p>
+  <button onclick="show('one')">Aaooo, open karo 🥹</button>
+</div>
+
+<div class="card hidden" id="one">
+  <h2>Ek baat bolun?</h2>
+  <p>Kabhi kabhi na, mera bas mann karta hai ki aap saamne hote aur main seedha aake aapko hug kar leti.</p>
+  <p>No explanation, no questions. Bas aap, main aur ek lamba sa hug. 🫂</p>
+  <button onclick="show('two')">Aur suno naaa ❤️</button>
+</div>
+
+<div class="card hidden" id="two">
+  <h2>A little confession 🤍</h2>
+  <p>Kittuuu, sometimes I don't even have a topic to talk about. I just want to hear your voice.</p>
+  <p class="big">Aap bolte raho, main sunti rahungi. 🥹</p>
+  <p>Pata nahi kyun, but your voice makes everything feel a little better. Kabhi kabhi bas aapki awaaz sunni hoti hai, that's it.</p>
+  <button onclick="show('three')">One more thinggg 🙈</button>
+</div>
+
+<div class="card hidden" id="three">
+  <h2>Ab thoda romance bhi ho jaaye? 🙈</h2>
+  <p>Aap paas hote na toh pehle ek tight hug milta...</p>
+  <p>Phir shayad ek forehead kiss, thodi si teasing, aur aapko tang karna toh compulsory hai. 😂❤️</p>
+  <p>And honestly, I would steal a few kisses too. No complaints allowed, Mr. Kittu! 😚</p>
+  <button onclick="show('four')">Hehe, nexttt 💌</button>
+</div>
+
+<div class="card hidden" id="four">
+  <h2>Things I want with you</h2>
+  <div class="note">🫂 A hug that lasts longer than usual.</div>
+  <div class="note">📞 Random calls and your familiar voice.</div>
+  <div class="note">😂 Silly fights followed by making up.</div>
+  <div class="note">🌙 Late-night talks, even about nothing.</div>
+  <div class="note">❤️ More little moments that belong only to us.</div>
+  <button onclick="show('five')">Final wala surprise 🥺</button>
+</div>
+
+<div class="card hidden" id="five">
+  <div class="heart">❤️</div>
+  <h1>My Kittuuu...</h1>
+  <p>I know we have our moods, our arguments and those days when we don't understand each other properly. But I still want all those little moments with you.</p>
+  <p>I want to know about your day, listen to your random stories, laugh at your silly jokes and sometimes just sit quietly with you.</p>
+  <p>And please, whenever you see me, remember that there's a girl who is probably already planning her next hug, kiss and million ways to annoy you. 😂</p>
+  <p class="big">Aaooo Kittuuu, ab ek virtual hug toh banta hai! 🫂❤️</p>
+  <h1>I LOVEEE YOUUU! 💗</h1>
+  <p>Always your Sugguu 🧿🤍</p>
+</div>
+
+<script>
+function show(id) {
+  document.querySelectorAll('.card').forEach(card => {
+    card.classList.add('hidden');
+  });
+  document.getElementById(id).classList.remove('hidden');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
